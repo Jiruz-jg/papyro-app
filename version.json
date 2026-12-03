@@ -1,0 +1,18 @@
+{
+  "apps": [
+    {
+      "nombre": "App de la familia",
+      "paquete": "com.ejemplo.app",
+      "versionCode": 25,
+      "versionName": "2.5",
+      "url": "https://ejemplo.com/app-2.5.apk"
+    },
+    {
+      "nombre": "Otra app de prueba",
+      "paquete": "com.ejemplo.otra",
+      "versionCode": 10,
+      "versionName": "1.0",
+      "url": "https://ejemplo.com/otra-1.0.apk"
+    }
+  ]
+}
