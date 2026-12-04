@@ -8,7 +8,7 @@
       "url": "https://ejemplo.com/app-2.5.apk"
     },
     {
-      "nombre": "Otra app de prueba",
+      "nombre": "M app de prueba",
       "paquete": "com.ejemplo.otra",
       "versionCode": 10,
       "versionName": "1.0",
