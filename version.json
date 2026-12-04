@@ -8,9 +8,9 @@
       "url": "https://ejemplo.com/app-2.5.apk"
     },
     {
-      "nombre": "applicationId",
-      "paquete": "com.ejemplo.otra",
-      "versionCode": 10,
+      "nombre": "Tienda Familiar (prueba)",
+      "paquete": "com.mibot.papyroapp",
+      "versionCode": 1,
       "versionName": "1.0",
       "url": "https://ejemplo.com/otra-2.0.apk"
     }
