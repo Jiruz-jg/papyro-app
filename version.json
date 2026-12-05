@@ -1,18 +1,25 @@
 {
   "apps": [
     {
-      "nombre": "App de la familia",
-      "paquete": "com.ejemplo.app",
-      "versionCode": 25,
-      "versionName": "2.5",
-      "url": "https://ejemplo.com/app-2.5.apk"
+      "nombre": "ClipBox",
+      "paquete": "org.clipbox.player",
+      "versionCode": 1632,
+      "versionName": "1.6.3.2",
+      "url": "https://github.com/Jiruz-jg/papyro-app/releases/download/clipbox/clipbox.apk"
     },
     {
-      "nombre": "Papyro Store (prueba)",
-      "paquete": "com.mibot.papyrostore",
-      "versionCode": 2,
-      "versionName": "2.0",
-      "url": "https://github.com/Jiruz-jg/papyro-app/releases/download/v2.0/app-debug.apk"
+      "nombre": "TizenTube",
+      "paquete": "io.gh.reisxd.tizentube.cobalt",
+      "versionCode": 203,
+      "versionName": "2.0.3",
+      "url": "https://github.com/reisxd/TizenTubeCobalt/releases/download/v2.0.3/cobalt-arm64.apk"
+    },
+    {
+      "nombre": "Xuper TV",
+      "paquete": "com.msandroid.tv",
+      "versionCode": 43304,
+      "versionName": "5.1.3",
+      "url": "https://github.com/Jiruz-jg/papyro-app/releases/download/Zuper/Xuper.apk"
     }
   ]
 }
