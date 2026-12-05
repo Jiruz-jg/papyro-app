@@ -8,11 +8,11 @@
       "url": "https://ejemplo.com/app-2.5.apk"
     },
     {
-      "nombre": "Tienda Familiar (prueba)",
-      "paquete": "com.mibot.papyroapp",
-      "versionCode": 2,
-      "versionName": "2.0",
-      "url": "https://github.com/Jiruz-jg/papyro-app/releases/download/v2.0/tienda-v2.0.apk"
+      "nombre": "Otra app de prueba",
+      "paquete": "com.ejemplo.otra",
+      "versionCode": 10,
+      "versionName": "1.0",
+      "url": "https://ejemplo.com/otra-1.0.apk"
     }
   ]
 }
