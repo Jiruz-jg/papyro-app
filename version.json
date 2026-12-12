@@ -33,9 +33,9 @@
                      "nombre":  "Xuper TV",
                      "paquete":  "com.msandroid.tv",
                      "versionCode":  43304,
-                     "versionName":  "5.1.3",
-                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/xuper-tv-v5.1.3/Xuper.Mod.v5.1.3.apk",
-                     "sha256":  "03786654b3e9a759d48c942d3e8e46b6e624271650c5f2dc2b90665f274fb2be",
+                     "versionName":  "5.1.4",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/xuper-tv-v5.1.4/xuper-tv-5.1.4.apk",
+                     "sha256":  "29c77987e2d17e6bf55b78e72f24a81683b4cbd62d8eec2fe540b62e3630a351",
                      "firmaSha256":  "860cd6c31525c616fa63d18c2c75c4d123ff0d10392edc8e917f8feeb3460eb6",
                      "minSdk":  0,
                      "abis":  [
@@ -44,7 +44,8 @@
                                   "x86",
                                   "x86_64"
                               ],
-                     "tamanoMB":  81.8
+                     "tamanoMB":  81.4,
+                     "notas":  "Verifica la firma antes de instalar"
                  }
              ]
 }
