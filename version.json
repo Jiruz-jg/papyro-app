@@ -18,9 +18,17 @@
                  {
                      "nombre":  "Papyro Store",
                      "paquete":  "com.mibot.papyrostore",
-                     "versionCode":  1,
-                     "versionName":  "1.0.",
-                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/papyro-store/papyro-store-1.0.apk"
+                     "versionCode":  3,
+                     "versionName":  "3.0",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/papyro-store-v3.0/papyro-store-3.0.apk",
+                     "sha256":  "39b6a3e57399873a1782473ad096608da210f6b0c5562e1211975c7bfab6da93",
+                     "firmaSha256":  "5b6f41e8d1d09fbdc46611bb030d3d4dfdf9750e84b96e7ef6a57110ff9d1c52",
+                     "minSdk":  0,
+                     "abis":  [
+
+                              ],
+                     "tamanoMB":  5.6,
+                     "notas":  "Verifica la firma antes de instalar"
                  },
                  {
                      "nombre":  "TizenTube",
