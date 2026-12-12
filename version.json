@@ -16,6 +16,13 @@
                      "tamanoMB":  34.1
                  },
                  {
+                     "nombre":  "Papyro Store",
+                     "paquete":  "com.mibot.papyrostore",
+                     "versionCode":  1,
+                     "versionName":  "1.0.",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/papyro-store/papyro-store-1.0.apk"
+                 },
+                 {
                      "nombre":  "TizenTube",
                      "paquete":  "io.gh.reisxd.tizentube.cobalt",
                      "versionCode":  203,
