@@ -1,25 +1,43 @@
 {
-  "apps": [
-    {
-      "nombre": "ClipBox",
-      "paquete": "org.clipbox.player",
-      "versionCode": 1632,
-      "versionName": "1.6.3.2",
-      "url": "https://clipbox.mov/download/clipbox.apk"
-    },
-    {
-      "nombre": "TizenTube",
-      "paquete": "io.gh.reisxd.tizentube.cobalt",
-      "versionCode": 203,
-      "versionName": "2.0.3",
-      "url": "https://github.com/reisxd/TizenTubeCobalt/releases/download/v2.0.3/cobalt-arm64.apk"
-    },
-    {
-      "nombre": "Xuper TV",
-      "paquete": "com.msandroid.tv",
-      "versionCode": 43304,
-      "versionName": "5.1.3",
-      "url": "https://github.com/Jiruz-jg/papyro-app/releases/download/Zuper/Xuper.Mod.v5.1.3.apk.apk"
-    }
-  ]
+    "apps":  [
+                 {
+                     "nombre":  "ClipBox",
+                     "paquete":  "org.clipbox.player",
+                     "versionCode":  1632,
+                     "versionName":  "1.6.3.2",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/clipbox-v1.6.3.2/clipbox-1.6.3.2.apk",
+                     "sha256":  "071e795dfa56a567c895d7346ba0215fddc9b1cc7298c8f57cd65678c954e93e",
+                     "firmaSha256":  "b317fd151f2560e0b825c8a7cafa519076e4799c13ec219fd2777be866fd21cb",
+                     "minSdk":  0,
+                     "abis":  [
+                                  "arm64-v8a",
+                                  "armeabi-v7a"
+                              ],
+                     "tamanoMB":  34.1
+                 },
+                 {
+                     "nombre":  "TizenTube",
+                     "paquete":  "io.gh.reisxd.tizentube.cobalt",
+                     "versionCode":  203,
+                     "versionName":  "2.0.3",
+                     "url":  "https://github.com/reisxd/TizenTubeCobalt/releases/download/v2.0.3/cobalt-arm64.apk"
+                 },
+                 {
+                     "nombre":  "Xuper TV",
+                     "paquete":  "com.msandroid.tv",
+                     "versionCode":  43304,
+                     "versionName":  "5.1.3",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/xuper-tv-v5.1.3/xuper-tv-5.1.3.apk",
+                     "sha256":  "03786654b3e9a759d48c942d3e8e46b6e624271650c5f2dc2b90665f274fb2be",
+                     "firmaSha256":  "860cd6c31525c616fa63d18c2c75c4d123ff0d10392edc8e917f8feeb3460eb6",
+                     "minSdk":  0,
+                     "abis":  [
+                                  "arm64-v8a",
+                                  "armeabi-v7a",
+                                  "x86",
+                                  "x86_64"
+                              ],
+                     "tamanoMB":  81.8
+                 }
+             ]
 }
