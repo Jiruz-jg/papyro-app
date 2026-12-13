@@ -54,6 +54,21 @@
                               ],
                      "tamanoMB":  81.4,
                      "notas":  "Verifica la firma antes de instalar"
+                 },
+                 {
+                     "nombre":  "Haven",
+                     "paquete":  "app.haventv",
+                     "versionCode":  483332,
+                     "versionName":  "0.5.2",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/haven-v0.5.2/haven-0.5.2.apk",
+                     "sha256":  "c16f284c119c59e1215a4e9919602e97318d8146557a80f537e68e7ed1edf49a",
+                     "firmaSha256":  "383bac1a8c97c8ee55035298889e0bc4a9d07378d11ad38f6898543ea8dc33e9",
+                     "minSdk":  0,
+                     "abis":  [
+                                  "arm64-v8a"
+                              ],
+                     "tamanoMB":  30.3,
+                     "notas":  "Verifica la firma antes de instalar"
                  }
              ]
 }
