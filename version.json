@@ -69,6 +69,21 @@
                               ],
                      "tamanoMB":  30.3,
                      "notas":  "Verifica la firma antes de instalar"
+                 },
+                 {
+                     "nombre":  "Kino",
+                     "paquete":  "com.arkiv.player.light",
+                     "versionCode":  1402,
+                     "versionName":  "0.9.98",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/kino-v0.9.98/kino-0.9.98.apk",
+                     "sha256":  "3af74467ef0799b2e23ca6220e2fe69b3b65b56e6b26aa1bb62f178a73c54ff9",
+                     "firmaSha256":  "35c2ff7d172f3001a48edac842dbe46058b80f8ae7c1ce3943d1c3b75477af31",
+                     "minSdk":  0,
+                     "abis":  [
+                                  "arm64-v8a"
+                              ],
+                     "tamanoMB":  15.6,
+                     "notas":  "Verifica la firma antes de instalar"
                  }
              ]
 }
