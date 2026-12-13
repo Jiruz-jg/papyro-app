@@ -18,10 +18,10 @@
                  {
                      "nombre":  "Papyro Store",
                      "paquete":  "com.mibot.papyrostore",
-                     "versionCode":  6,
-                     "versionName":  "6.0",
-                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/papyro-store-v6.0/papyro-store-6.0.apk",
-                     "sha256":  "f2d798ba9bc5cc3562f14dc3f6f7766a6c49763c04cdefc041d8c787832870bd",
+                     "versionCode":  7,
+                     "versionName":  "7.0",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/papyro-store-v7.0/papyro-store-7.0.apk",
+                     "sha256":  "0707ce2ca6e0c362afcd95f677a5f5dd79f2be89da9755933af379e82ccf948a",
                      "firmaSha256":  "5b6f41e8d1d09fbdc46611bb030d3d4dfdf9750e84b96e7ef6a57110ff9d1c52",
                      "minSdk":  0,
                      "abis":  [
