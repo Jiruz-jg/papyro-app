@@ -71,18 +71,21 @@
                      "notas":  "Verifica la firma antes de instalar"
                  },
                  {
-                     "nombre":  "Kinotv",
+                     "nombre":  "KinoTV",
                      "paquete":  "com.arkiv.player.light",
-                     "versionCode":  1401,
-                     "versionName":  "0.9.98",
-                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/kinotv-v0.9.98/kinotv-0.9.98.apk",
-                     "sha256":  "315a31562057e39c72aa0a7f66d74a18c333fbb726c43e76be4f972ad0522554",
+                     "versionCode":  1449,
+                     "versionName":  "1.1.1",
+                     "url":  "https://github.com/Jiruz-jg/papyro-app/releases/download/kinotv-v1.1.1/kinotv-1.1.1.apk",
+                     "sha256":  "f22d198f22f3ef47869521e9942b30277ae5d26a7a2bb10abbaff5dd4ef4fb2c",
                      "firmaSha256":  "35c2ff7d172f3001a48edac842dbe46058b80f8ae7c1ce3943d1c3b75477af31",
                      "minSdk":  24,
                      "abis":  [
-                                  "armeabi-v7a"
+                                  "arm64-v8a",
+                                  "armeabi-v7a",
+                                  "x86",
+                                  "x86_64"
                               ],
-                     "tamanoMB":  15.3,
+                     "tamanoMB":  19.6,
                      "notas":  "Verifica la firma antes de instalar"
                  }
              ]
